@@ -27,3 +27,4 @@ Normalización y vinculación de IDs.
 Aplicación de restricciones de seguridad (FK).
 
 Bloque de Análisis de Negocio.
+Dataset: Los datos utilizados en este proyecto provienen de Kaggle: https://www.kaggle.com/datasets/ricardoguzmanalfaro/videojuegosdata
